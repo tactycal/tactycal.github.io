@@ -1,0 +1,264 @@
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tactycal</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script type="text/javascript" src="/lib/promise.min.js"></script>
+  <!--<script type="text/javascript" src="/lib/live.js"></script>-->
+  <script
+    type="text/javascript"
+    src="https://cdnjs.cloudflare.com/ajax/libs/fetch/2.0.2/fetch.min.js"
+  ></script>
+
+  <link
+    rel="apple-touch-icon"
+    sizes="180x180"
+    href="/apple-touch-icon.png?v=1"
+  />
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="32x32"
+    href="/favicon-32x32.png?v=1"
+  />
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="16x16"
+    href="/favicon-16x16.png?v=1"
+  />
+  <link rel="manifest" href="/manifest.json?v=1" />
+  <link rel="mask-icon" href="/safari-pinned-tab.svg?v=1" color="#8a9ba8" />
+  <link rel="shortcut icon" href="/favicon.ico?v=1" />
+  <meta name="apple-mobile-web-app-title" content="Tactycal" />
+  <meta name="application-name" content="Tactycal" />
+  <meta name="theme-color" content="#ced9e0" />
+</head>
+
+<body class="inverted">
+  <div class="app">
+    <nav role="navigation" class="masthead guest">
+      <a href="/" class="logo">
+        <img src="/Tactycal-logo-full-beta.png" data-rjs="3" />
+      </a>
+      <div class="signIn">
+        <span class="lg">Already have access?</span>
+        <a href="https://app.tactycal.com/login">Sign in</a>
+      </div>
+    </nav>
+
+    <article class="appContent">
+      <div class="promo">
+        <span class="headline">Keep your servers safe, with ease</span>
+        <div class="more">
+          <span class="start"
+            >Tactycal is the server security assistant for </span
+          ><strong>Ubuntu</strong>, <strong>Debian</strong>,
+          <strong>RedHat</strong>, <strong>CentOS</strong>,
+          <strong>AWS AMI</strong>, <strong>openSUSE</strong> and
+          <strong>SLES</strong> distributions.
+        </div>
+        <a href="https://app.tactycal.com/registration" class="btn"
+          >Create your account</a
+        >
+        <div class="screenshot">
+          <img
+            src="/screenshot.png"
+            alt="screenshot"
+            title="Tactycal screenshot"
+          />
+        </div>
+      </div>
+      <div class="featuresWrap">
+        <div class="features">
+          <ul class="tabs">
+            <li class="monitor">
+              <img
+                src="/Tactycal-illustration-monitor.png"
+                alt="monitor"
+                title="Tactycal monitor"
+              />
+              <strong>Continuous monitoring</strong>
+              <p>
+                Keep track of 100+ servers and inspect their packages for known
+                vulnerabilities, listed in public CVEs.
+              </p>
+              <p class="status">Available now</p>
+            </li>
+            <li class="patch">
+              <img
+                src="/Tactycal-illustration-resolve.png"
+                alt="resolve"
+                title="Tactycal resolve"
+              />
+              <strong>Quick resolution</strong>
+              <p>
+                Patch affected hosts, or involve stakeholders on plan-of-action
+                for vulnerabilities without patches.
+              </p>
+              <p class="status">Coming soon</p>
+            </li>
+            <li class="report">
+              <img
+                src="/Tactycal-illustration-report.png"
+                alt="report"
+                title="Tactycal report"
+              />
+              <strong>Effortless reporting</strong>
+              <p>
+                Managers, business partners and auditors can all follow your
+                security track-record, no extra work required.
+              </p>
+              <p class="status">Coming soon</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="about" id="about">
+        <h2>Why Tactycal</h2>
+
+        <p>
+          At <a href="http://3fs.si" target="3fs">3fs</a> we innovate digital
+          products and ways-of-working, often for some of the world's largest
+          companies. If you are reading this, chances are you share a similar
+          job description.
+        </p>
+
+        <p>
+          Scale of such operations comes with its own set of challenges,
+          especially in the realm of security. You know the pains: dozens of
+          hosts, numerous CVEs to follow, …
+        </p>
+
+        <p>
+          Well, one day we had enough and asked ourselves: provisioning a host
+          has become so easy, why does securing it have to be so hard? As it
+          turns out, it doesn’t.
+        </p>
+
+        <p>
+          We believe we’re off to a good start with Tactycal, already using it
+          on dozens of our hosts. It will soon be available to anyone; if you
+          sign up as our tester, you can have it right away.
+        </p>
+      </div>
+
+      <div class="enlist">
+        <div class="inner">
+          <h2>Sign up for early access</h2>
+
+          <!--
+                    <form action="/be/submit" id="signup" onsubmit="return handleFormSubmit()">
+                        <div class="row">
+                            <div class="form-group">
+                                <input type="text" class="form-control" placeholder="Enter your e-mail address" id="email">
+                            </div>
+
+                            <button class="btn">Sign me up!</button>
+                        </div>
+
+                        <div id="feedback"></div>
+                    </form>
+                    -->
+
+          <div class="details">
+            Tactycal is currently in beta stage and is available free of charge.
+            We invite you to use it and kindly ask for your feedback in return.
+            <strong
+              >It will be a paid-for service after the official launch.</strong
+            >
+          </div>
+
+          <a href="https://app.tactycal.com/registration" class="btn"
+            >Create your account</a
+          >
+        </div>
+      </div>
+    </article>
+
+    <footer>
+      <ul class="details">
+        <!--<li><a href="/about.html">About</a></li>-->
+        <li>
+          <a href="/privacy.html">
+            <span class="sm">Privacy</span>
+            <span class="lg">Privacy Policy</span>
+          </a>
+        </li>
+        <li>
+          <a href="/terms.html">
+            <span class="sm">ToS</span>
+            <span class="lg">Terms of Service</span>
+          </a>
+        </li>
+      </ul>
+      <ul class="public">
+        <li class="github">
+          <a href="https://github.com/tactycal" target="github">
+            <i></i><span class="lg">Github</span>
+          </a>
+        </li>
+        <li class="twitter">
+          <a href="https://twitter.com/tactycal" target="twitter">
+            <i></i><span class="lg">Twitter</span>
+          </a>
+        </li>
+      </ul>
+    </footer>
+  </div>
+</body>
+
+<script type="text/javascript">
+  "use strict";
+
+  var defaultErr = "Failed to submit form";
+  var validEmailRe =
+    /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+
+  function handleFormSubmit(ev) {
+    var b = { email: document.getElementById("email").value };
+
+    if (!validEmailRe.test(b.email)) {
+      showResponse("warning", "Please enter a valid e-mail address.");
+      return false;
+    }
+
+    fetch("/submit", { method: "POST", body: JSON.stringify(b) })
+      .then(processResponse)
+      .catch(function (exc) {
+        showResponse("warning", defaultErr);
+      });
+
+    return false;
+  }
+
+  function processResponse(response) {
+    if (response.status >= 300) {
+      response
+        .json()
+        .then(function (data) {
+          showResponse("warning", (data && data.Error) || defaultErr);
+        })
+        .catch(function (exc) {
+          showResponse("warning", defaultErr);
+        });
+    } else {
+      showResponse(
+        "success",
+        "You have been added to the list! Check your e-mail.",
+      );
+    }
+  }
+
+  function showResponse(status, msg) {
+    var feedback = document.getElementById("feedback");
+
+    feedback.className = status;
+    feedback.innerHTML = msg;
+  }
+</script>
+<script
+  type="text/javascript"
+  src="https://cdnjs.cloudflare.com/ajax/libs/retina.js/2.1.2/retina.min.js"
+></script>
